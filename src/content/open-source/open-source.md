@@ -4,6 +4,11 @@
 ### I also have a bunch of first party open source packages! Check out my [projects page](/projects) for a list of those!
 ![a git visual](~content/open-source/git.png)
 
+### [ashell (Linux status bar)](https://github.com/MalpenZibo/ashell) --- [fix(idle_inhibitor): recreate surface after layer surface close](https://github.com/MalpenZibo/ashell/commit/33a3d6f89203ac11851f75e59194fed11973d92e)
+- Pull Request: https://github.com/MalpenZibo/ashell/pull/1204
+- Fixes a bug where the idle inhibitor stopped working after a monitor disconnected (e.g., screen sleep).
+  - Recreates the underlying Wayland layer surface if the compositor destroys it, instead of leaving the inhibitor attached to a dead surface.
+
 ### [Heimdall (self-hosted Dashboard)](https://github.com/linuxserver/Heimdall) --- [Add pinned & order to import/export](https://github.com/linuxserver/Heimdall/pull/1592)
 - Pull Request: https://github.com/linuxserver/Heimdall/pull/1592
 - Adds pinned status and display order to the import/export API, so backups fully preserve the home screen layout.
